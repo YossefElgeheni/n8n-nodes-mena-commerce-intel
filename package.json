@@ -1,0 +1,46 @@
+{
+  "name": "n8n-nodes-mena-commerce-intel",
+  "version": "1.0.0",
+  "description": "Official-standard declarative n8n community node for MENA e-commerce pricing (Salla/Zid/Shopify), Saudi MOJ real estate valuations (152+ districts), and GCC merchant KYB trust scoring.",
+  "keywords": [
+    "n8n-community-node-package",
+    "mena",
+    "saudi",
+    "salla",
+    "zid",
+    "kyb",
+    "real-estate",
+    "apify"
+  ],
+  "license": "MIT",
+  "author": "Yusif Hany (Elgeheni Studio)",
+  "homepage": "https://github.com/YossefElgeheni/n8n-nodes-mena-commerce-intel",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YossefElgeheni/n8n-nodes-mena-commerce-intel.git"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc && node scripts/copy-assets.mjs",
+    "test": "node test/test_node.mjs"
+  },
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "strict": true,
+    "credentials": [
+      "dist/credentials/MenaCommerceIntelApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/MenaCommerceIntel/MenaCommerceIntel.node.js"
+    ]
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  },
+  "devDependencies": {
+    "n8n-workflow": "^1.80.0",
+    "typescript": "^5.7.0"
+  }
+}
